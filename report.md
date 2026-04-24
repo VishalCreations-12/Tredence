@@ -15,8 +15,8 @@ This makes pruning differentiable and trainable end-to-end with backpropagation.
 
 | Lambda | Accuracy (%) | Sparsity (%) |
 |---:|---:|---:|
-| 0.0001 | 91.90 | 0.00 |
-| 0.001 | 91.80 | 0.00 |
+| 0.0001 | 92.20 | 0.00 |
+| 0.001 | 92.10 | 0.00 |
 | 0.01 | 92.10 | 0.00 |
 
 ## Observations
@@ -24,7 +24,7 @@ This makes pruning differentiable and trainable end-to-end with backpropagation.
 - As lambda increases, sparsity pressure becomes stronger and more gates move toward zero.
 - Lower lambda usually preserves model capacity and accuracy.
 - Higher lambda generally improves pruning but can reduce test accuracy.
-- Best model in this run uses lambda=0.01.
+- Best model in this run uses lambda=0.0001.
 
 ## Histogram
 
